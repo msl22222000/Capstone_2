@@ -11,13 +11,11 @@
 
 **Project video (10 min):** [ADD YOUR VIDEO LINK HERE]
 
-## About Me
-
-[ADD 2 OR 3 SENTENCES ABOUT YOU: who you are, why you are studying data analysis, what you want to do next.]
-
 ## Project Goal
 
 Emporium's marketing team needs to decide where to focus its time and money next quarter. In this project I act as the data analyst for the New York and New Jersey territories. I use the sales data to compare the two territories, find the strongest and weakest stores, learn about rewards customers and product categories, and give a recommendation.
+
+**The question:** Where should Emporium's marketing team focus next quarter: New York or New Jersey, and on which stores and products?
 
 ## Questions Answered
 
@@ -63,7 +61,6 @@ Sales from January 2022 to December 2025.
 | Chart 3 | Q5 | Grouped bar | Average transactions per month by category |
 | Chart 4 | Q5 | Multi-line | Monthly revenue by category |
 
-[OPTIONAL: ADD CHART IMAGES HERE. Save each chart as a PNG, upload it to the repo, and add a line like: `![Chart 1](chart1.png)`]
 
 ## Key Findings
 
@@ -85,30 +82,4 @@ Sales from January 2022 to December 2025.
 5. Get more customers into the rewards program.
 6. Sell more books.
 
-**Main priority and why:** [ADD IN YOUR OWN WORDS WHICH RECOMMENDATION YOU WOULD DO FIRST AND WHY.]
-
-## Limitations
-
-The data shows what happened, not why. For example, it does not explain the October 2025 spike or the drop at Paterson, so the managers should be asked before acting on those.
-
-## Challenges and What I Learned
-
-- **Challenges:** [ADD WHAT WAS HARD, FOR EXAMPLE THE DATA TRAPS OR THE CHARTS.]
-- **What I learned:** [ADD WHAT YOU LEARNED ABOUT PANDAS, MATPLOTLIB, OR DATA STORYTELLING.]
-- **What I would do next:** [ADD WHAT YOU WOULD ADD WITH MORE TIME.]
-
-## Files
-
-- `lalmi_sales_analysis.ipynb`: the full analysis notebook
-- `README.md`: this file
-- [ADD ANY OTHER FILES, FOR EXAMPLE CHART IMAGES OR THE SLIDES]
-
-## How to Run
-
-1. Put the CSV files in the same folder as the notebook.
-2. Install the libraries: `pandas`, `matplotlib`, `numpy`.
-3. Open `lalmi_sales_analysis.ipynb` in Jupyter and choose **Restart & Run All**.
-
-## Acknowledgments
-
-[OPTIONAL: THANK YOUR INSTRUCTOR, CLASSMATES, OR ANYONE WHO HELPED.]
+**Main priority and why:**
