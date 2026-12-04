@@ -2,18 +2,19 @@
 
 **Author:** Mohammed Sohaib Lalmi
 **Program:** Year Up United, Data Analyst Training Academy
-**Cohort / Class:** [ADD YOUR COHORT OR CLASS]
-**Instructor:** [ADD INSTRUCTOR NAME]
-**Date:** [ADD DATE]
-**Contact:** [ADD YOUR EMAIL] | [ADD YOUR LINKEDIN] | [ADD YOUR GITHUB PROFILE]
+**Territories:** New York (East region) and New Jersey (Northeast region)
+
+---
 
 ## Video
 
 **Project video (10 min):** [ADD YOUR VIDEO LINK HERE]
 
+---
+
 ## Project Goal
 
-Emporium's marketing team needs to decide where to focus its time and money next quarter. In this project I act as the data analyst for the New York and New Jersey territories. I use the sales data to compare the two territories, find the strongest and weakest stores, learn about rewards customers and product categories, and give a recommendation.
+Emporium's marketing team needs to decide where to focus its time and money next quarter. I act as the data analyst for the New York and New Jersey territories. I use the sales data to compare the two territories, find the strongest and weakest stores, learn about rewards customers and product categories, and give a recommendation.
 
 **The question:** Where should Emporium's marketing team focus next quarter: New York or New Jersey, and on which stores and products?
 
@@ -23,8 +24,10 @@ Emporium's marketing team needs to decide where to focus its time and money next
 2. What is the monthly revenue for each territory?
 3. How do the stores rank within each territory?
 4. Who are the top rewards customers?
-5. What are the transactions and revenue per month by product category, and what do they say about popular products and growth?
+5. What are the transactions and revenue per month by product category?
 6. Where should marketing focus next quarter?
+
+---
 
 ## Data
 
@@ -38,19 +41,20 @@ Sales from January 2022 to December 2025.
 | `ProductCategories.csv` | Category and subcategory names |
 | `customer_list.csv` | Rewards customers (pipe-separated) |
 
-### Data issues handled
+**Data issues handled**
 
-- The customer file uses a pipe (`|`) as the separator, not a comma, so it is read with `sep='|'`.
+- The customer file uses a pipe (`|`) as the separator, so it is read with `sep='|'`.
 - Transaction dates are stored as text, so they are converted to real dates and grouped by month.
 - Most transactions have no RewardsID. Blanks are dropped only for the rewards analysis, so revenue totals keep every sale.
-- Every sale matched a product category (0 missing in both territories).
+- Every sale matched a product category (0 missing).
+
+---
 
 ## Approach
 
-- **KPI:** revenue per store. New Jersey has 16 stores and New York has 12, so total revenue alone would not be a fair comparison.
+- **KPI:** revenue per store. New Jersey has 16 stores and New York has 12, so total revenue alone is not a fair comparison.
 - **Benchmarks:** the other territory and the four flagship (best) stores.
-- **Tools:** Python with **pandas** to load, clean, merge and summarize the data, and **Matplotlib** to build the charts.
-- **Why this approach:** [ADD IN YOUR OWN WORDS WHY YOU CHOSE THIS KPI AND THESE CHARTS.]
+- **Tools:** Python with **pandas** (load, clean, merge, summarize) and **Matplotlib** (charts).
 
 ## Charts
 
@@ -61,17 +65,19 @@ Sales from January 2022 to December 2025.
 | Chart 3 | Q5 | Grouped bar | Average transactions per month by category |
 | Chart 4 | Q5 | Multi-line | Monthly revenue by category |
 
+---
 
 ## Key Findings
 
-- **Total revenue:** New Jersey is higher ($5.18M vs $4.33M for New York).
-- **Revenue per store:** New York is higher ($361K vs $323K).
-- **Flagship stores:** Four stores (New York and Rochester in NY, Newark and Trenton in NJ) bring in about 26% of all revenue.
-- **Paterson (NJ):** Only $67K, with sales that almost stop after 2022. This may be a closed store or missing data, and should be checked.
-- **Rewards:** Only 10.4% of transactions have a RewardsID in both territories. Top customers are Julian Bashir ($6,039, NY) and Ben Linus ($4,811, NJ). The top 10 customers are 8.5% (NY) and 6.9% (NJ) of rewards revenue.
-- **Categories:** Technology & Accessories is about 70% of revenue in both territories, with an average sale of $460 to $476. Stationery and Supplies has the most transactions (6,549 in NY, 8,265 in NJ) but only about $10 per sale. Books (General) has the fewest transactions.
-- **Trend:** Both territories grew, and October 2025 is the highest month for both.
-- **My most interesting finding:** [ADD YOUR OWN FINDING OR WHAT SURPRISED YOU.]
+| Topic | Finding |
+|---|---|
+| Total revenue | New Jersey is higher: $5.18M vs $4.33M |
+| Revenue per store | New York is higher: $361K vs $323K |
+| Best stores | New York, Rochester, Newark and Trenton bring in about 26% of all revenue |
+| Paterson (NJ) | Only $67K, and sales almost stop after 2022. This may be a closed store or missing data |
+| Rewards | Only 10.4% of transactions have a RewardsID. Top customers: Julian Bashir ($6,039, NY) and Ben Linus ($4,811, NJ) |
+| Categories | Technology & Accessories is about 70% of revenue. Stationery has the most transactions but only about $10 per sale. Books has the fewest transactions |
+| Trend | Both territories grew. October 2025 is the highest month for both |
 
 ## Recommendation
 
@@ -82,4 +88,19 @@ Sales from January 2022 to December 2025.
 5. Get more customers into the rewards program.
 6. Sell more books.
 
-**Main priority and why:**
+## Limitations
+
+The data shows what happened, not why. It does not explain the October 2025 spike or the drop at Paterson, so the managers should be asked before acting on those.
+
+---
+
+## Files
+
+- `lalmi_sales_analysis.ipynb`: the full analysis notebook
+- `README.md`: this file
+
+## How to Run
+
+1. Put the CSV files in the same folder as the notebook.
+2. Install `pandas`, `matplotlib` and `numpy`.
+3. Open `lalmi_sales_analysis.ipynb` in Jupyter and choose **Restart & Run All**.
