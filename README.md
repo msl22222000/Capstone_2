@@ -21,7 +21,7 @@ The Jupyter Notebook walks through:
 - Jupyter Notebook
 
 ## Video Demo
-Video will be published once it's ready
+https://yearuptemp-my.sharepoint.com/:v:/g/personal/mlalmi_my_yearupunited_org/IQCT4_K3bGooTYY8aBbgoxnpAYeNrE22AFkRzZmg7RtI9Rc?e=yHBGE9&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 
 ## How to Run
 1. Clone this repository
