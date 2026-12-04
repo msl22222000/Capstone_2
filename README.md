@@ -5,7 +5,7 @@
 | **Author** | Mohammed Sohaib Lalmi |
 | **Program** | Year Up United, Data Analyst Training Academy |
 | **Territories** | New York (East region) and New Jersey (Northeast region) |
-| **Project video** | [ADD YOUR VIDEO LINK HERE] |
+| **Project video** | https://yearuptemp-my.sharepoint.com/:v:/g/personal/mlalmi_my_yearupunited_org/IQCT4_K3bGooTYY8aBbgoxnpAYeNrE22AFkRzZmg7RtI9Rc?e=xja26t&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
 
 ---
 
@@ -86,4 +86,32 @@ Sales from January 2022 to December 2025.
 | Revenue per store | New York is higher: $361K vs $323K |
 | Best stores | New York, Rochester, Newark and Trenton bring in about 26% of all revenue |
 | Paterson (NJ) | Only $67K, and sales almost stop after 2022. This may be a closed store or missing data |
-| Rewards | Only 10.4% of transactions have a RewardsID. Top customers: Julian Bashir ($6,039, NY) and
+| Rewards | Only 10.4% of transactions have a RewardsID. Top customers: Julian Bashir ($6,039, NY) and Ben Linus ($4,811, NJ) |
+| Categories | Technology & Accessories is about 70% of revenue. Stationery has the most transactions but only about $10 per sale. Books has the fewest transactions |
+| Trend | Both territories grew. October 2025 is the highest month for both |
+
+## Recommendation
+
+1. Put Technology deals in the four best stores.
+2. Find out why Paterson sells so little.
+3. Do in other stores what the four best stores do.
+4. Sell stationery together with bigger items.
+5. Get more customers into the rewards program.
+6. Sell more books.
+
+## Limitations
+
+The data shows what happened, not why. It does not explain the October 2025 spike or the drop at Paterson, so the managers should be asked before acting on those.
+
+---
+
+## Files
+
+- `lalmi_sales_analysis.ipynb`: the full analysis notebook
+- `README.md`: this file
+
+## How to Run
+
+1. Put the CSV files in the same folder as the notebook.
+2. Install `pandas`, `matplotlib` and `numpy`.
+3. Open `lalmi_sales_analysis.ipynb` in Jupyter and choose **Restart & Run All**.
